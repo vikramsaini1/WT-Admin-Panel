@@ -1,0 +1,9 @@
+export const currency = '$';
+export const currentYear = new Date().getFullYear();
+export const appName = 'washingtons';
+export const appTitle = 'washingtons - Responsive Bootstrap 5 Admin Dashboard';
+export const appDescription = 'washingtons is a modern, responsive admin dashboard available on ThemeForest. Ideal for building CRM, CMS, project management tools, and custom web applications with a clean UI, flexible layouts, and rich features.';
+export const author = 'AfforDwell';
+export const authorWebsite = 'https://AfforDwell.com/';
+export const authorContact = '';
+export const basePath = '';
